@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GITU AI</string>
+    <string name="greeting">ନମସ୍କାର! ମୁଁ GITU AI</string>
+    <string name="voice">କଥା କୁହନ୍ତୁ</string>
+    <string name="hint">ଏଠାରେ ଲେଖନ୍ତୁ…</string>
+    <string name="send">ପଠାନ୍ତୁ</string>
+    <string name="quick">ଶୀଘ୍ର କାମ</string>
+    <string name="history">ପୁରୁଣା କଥାବାର୍ତ୍ତା</string>
+    <string name="no_history">ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି କଥାବାର୍ତ୍ତା ନାହିଁ</string>
+    <string name="settings">ସେଟିଂସ୍</string>
+    <string name="dial">ଫୋନ୍</string>
+    <string name="web">ୱେବସାଇଟ୍</string>
+    <string name="document">ଡକ୍ୟୁମେଣ୍ଟ</string>
+    <string name="memory">ମେମୋରୀ</string>
+    <string name="back">ପଛକୁ</string>
+    <string name="not_ready">ଏହି ଫିଚର୍ ଏପର୍ଯ୍ୟନ୍ତ ତିଆରି ହୋଇନାହିଁ।</string>
+    <string name="your_message">ଆପଣଙ୍କ ବାର୍ତ୍ତା: %1$s</string>
+    <string name="no_app">ଏହି କାମ ପାଇଁ ଫୋନ୍‌ରେ କୌଣସି ଆପ୍ ନାହିଁ</string>
+</resources>
