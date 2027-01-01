@@ -16,14 +16,13 @@ import com.gitu.ai.R
 
 /** Honest stand-in for screens that later stages will build. */
 @Composable
-fun PlaceholderScreen(title: String, detail: String? = null, onBack: () -> Unit) {
+fun PlaceholderScreen(title: String, onBack: () -> Unit) {
     Column(
         Modifier.fillMaxSize().safeDrawingPadding().padding(20.dp),
         verticalArrangement = Arrangement.spacedBy(16.dp)
     ) {
         TextButton(onBack) { Text(stringResource(R.string.back)) }
         Text(title, style = MaterialTheme.typography.headlineSmall)
-        detail?.let { Text(it) }
         Text(stringResource(R.string.not_ready))
     }
 }

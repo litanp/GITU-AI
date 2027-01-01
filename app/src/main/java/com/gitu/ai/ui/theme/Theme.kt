@@ -12,6 +12,7 @@ val Glass = Color(0x1AFFFFFF)
 
 private val Colors = darkColorScheme(
     primary = ElectricBlue,
+    onPrimary = Color.White,
     secondary = Purple,
     background = Navy,
     surface = Navy,

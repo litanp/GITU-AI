@@ -1,6 +1,6 @@
 # GITU AI - Stage 1
 
-Status: source written, NOT yet compiled or tested.
+Stage 2: AI chat through server/worker.js (Cloudflare Worker, secrets GEMINI_API_KEY and APP_TOKEN).
 
 ## Architecture (MVVM + Clean Architecture)
 UI (Compose) -> ViewModel -> UseCase -> Repository interface -> Data (Room, DataStore, Retrofit)
@@ -28,5 +28,5 @@ Home screen, animated orb, navigation, voice-to-text (depends on the phone's spe
 service; Odia may be unavailable), open dialer, open browser.
 
 ## Not built yet
-AI replies, spoken replies, memory, history, documents, images, agent, settings.
+Spoken replies, memory, history, documents, images, agent.
 Splash, onboarding and permission screens.

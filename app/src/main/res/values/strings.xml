@@ -7,7 +7,7 @@
     <string name="send">ପଠାନ୍ତୁ</string>
     <string name="quick">ଶୀଘ୍ର କାମ</string>
     <string name="history">ପୁରୁଣା କଥାବାର୍ତ୍ତା</string>
-    <string name="no_history">ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି କଥାବାର୍ତ୍ତା ନାହିଁ</string>
+    <string name="no_history">କଥାବାର୍ତ୍ତା ସେଭ୍ କରିବା ଏପର୍ଯ୍ୟନ୍ତ ତିଆରି ହୋଇନାହିଁ</string>
     <string name="settings">ସେଟିଂସ୍</string>
     <string name="dial">ଫୋନ୍</string>
     <string name="web">ୱେବସାଇଟ୍</string>
@@ -15,6 +15,11 @@
     <string name="memory">ମେମୋରୀ</string>
     <string name="back">ପଛକୁ</string>
     <string name="not_ready">ଏହି ଫିଚର୍ ଏପର୍ଯ୍ୟନ୍ତ ତିଆରି ହୋଇନାହିଁ।</string>
-    <string name="your_message">ଆପଣଙ୍କ ବାର୍ତ୍ତା: %1$s</string>
     <string name="no_app">ଏହି କାମ ପାଇଁ ଫୋନ୍‌ରେ କୌଣସି ଆପ୍ ନାହିଁ</string>
+    <string name="server_url">ସର୍ଭର URL (https://…)</string>
+    <string name="passcode">ପାସକୋଡ୍</string>
+    <string name="save">ସେଭ୍ କରନ୍ତୁ</string>
+    <string name="saved">ସେଭ୍ ହୋଇଗଲା</string>
+    <string name="retry">ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ</string>
+    <string name="setup_needed">ସେଟିଂସ୍‌ରେ ସର୍ଭର URL ଓ ପାସକୋଡ୍ ଦିଅନ୍ତୁ</string>
 </resources>
